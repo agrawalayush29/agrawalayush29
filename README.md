@@ -49,3 +49,5 @@ Final-year project by a team of three, where I built the FastAPI backend. It cla
 ## Beyond code
 
 I am a senior advisor to µCR, JIIT's robotics hub. In 2025-2026, I led its 40-member technical team as technical head.
+
+
