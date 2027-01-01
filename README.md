@@ -4,7 +4,7 @@ Final-year Computer Science student at JIIT, Noida, graduating in June 2027. I b
 
 **Open to work:** AI/ML, generative AI, data science, data analyst, software engineering, and backend roles. Full-time, part-time, internship, or freelance. I'm based in Pune and Noida, India, and open to remote, hybrid, on-site, and relocation.
 
-[LinkedIn](https://www.linkedin.com/in/ayush-agrawal-1825582a0) · [Email](mailto:ayush.2601agrawal@gmail.com)
+[Portfolio](https://ayushagrawaljaypee.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ayush-agrawal-1825582a0) · [Email](mailto:ayush.2601agrawal@gmail.com)
 
 ## Selected projects
 
