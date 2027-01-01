@@ -28,6 +28,7 @@ Final-year project by a team of three, where I built the FastAPI backend. It cla
 
 ## Experience
 
+- **Freelance Developer, Sunfinity Technology Solutions** (Oct 2026 to Jan 2027): built a tool that maps and migrates Oracle databases to PostgreSQL, with rule-based schema conversion, review reports, parallel loading, rollback, and source-to-target validation.
 - **LLM Evaluator (freelance), DataAnnotation** (Sep 2026): reviewed model responses for accuracy, reasoning errors, and hallucinations.
 - **Data Analyst Intern, Tenneco** (May to Jul 2026): defect classification with class-weighted XGBoost on a large, highly imbalanced automotive dataset. Reached 96.12% test accuracy and 0.74 macro F1 on subcategory prediction.
 - **AI/ML Intern, Sunfinity Technology Solutions** (Jan to Apr 2026): built AutoCleanML and its FastAPI service.
